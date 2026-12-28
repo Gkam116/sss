@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "id": "rd5visuals",
+  "version": "1.0.0",
+  "name": "RD5 Visuals",
+  "description": "HUD, оптимизация и авто-ресурспак для Action & Stuff (Java)",
+  "authors": ["RD5"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["com.rd5.visuals.RD5Visuals"]
+  },
+  "mixins": [
+    "rd5visuals.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.1",
+    "fabric-api": "*"
+  }
+}

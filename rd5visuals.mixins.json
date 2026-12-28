@@ -1,0 +1,11 @@
+{
+  "required": true,
+  "package": "com.rd5.visuals.hud",
+  "compatibilityLevel": "JAVA_21",
+  "client": [
+    "ChatAvatarMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
